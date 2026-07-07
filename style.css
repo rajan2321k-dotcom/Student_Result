@@ -1,0 +1,122 @@
+body{
+    font-family: Arial;
+    margin: 0;
+    min-height: 50vh;
+    background: linear-gradient(135deg, #000000, #3b2f00, #d4af37, #000000);
+    background-size: 300% 300%;
+    animation: gradientShift 10s ease infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container{
+    width: 800px;
+    margin: 40px;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 30px;
+    text-align: center;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(212, 175, 55, 0.3);
+    border: 1px solid #d4af37;
+}
+
+
+input{
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    outline: none;
+    background: #111;
+    color: #fff;
+}
+
+button{
+    padding: 10px 25px;
+    background: linear-gradient(135deg, #d4af37, #8b6b00);
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s ease;
+}
+
+button:hover{
+    transform: translateY(-2px);
+}
+
+#result{
+    margin-top: 20px;
+    text-align: left;
+    padding: 12px;
+    border-radius: 10px;
+    background: #111;
+    color: #f5d76e;
+    border: 1px solid #d4af37;
+}
+
+.result-list{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.result-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+    background: #1a1a1a;
+    border-radius: 6px;
+    border: 1px solid #3a2f00;
+}
+
+.result-row span{
+    color: #f5d76e;
+}
+
+.result-row strong{
+    color: #fff;
+}
+
+.status{
+    margin-left: 8px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status.pass{
+    background: #1b5e20;
+    color: #d9f7be;
+}
+
+.status.fail{
+    background: #7f1d1d;
+    color: #ffe4e6;
+}
+
+.grade{
+    color: #ffd54f;
+}
+
+h1{
+    color: #d4af37;
+    text-shadow: 0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+.percentage{
+    margin-top: 10px;
+    color: #ffd54f;
+    font-size: 16px;
+}
